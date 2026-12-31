@@ -23,6 +23,14 @@ class Logger {
         }
     }
 
+    error(message) {
+        const logEntry = new LogEntry(`[ERROR] ${message}`);
+        this.logs.push(logEntry);
+        if (this.debugMode) {
+            console.error(logEntry.toString());
+        }
+    }
+
     getLogs() {
         return this.logs;
     }
