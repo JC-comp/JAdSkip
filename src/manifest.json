@@ -44,7 +44,6 @@
             ],
             "js": [
                 "js/core/function.js",
-                "js/core/logger.js",
                 "js/core/yt/buffer.js",
                 "js/core/yt/content.js"
             ],
@@ -67,7 +66,6 @@
             ],
             "js": [
                 "js/core/function.js",
-                "js/core/logger.js",
                 "js/core/ytm/content.js"
             ],
             "world": "MAIN"
